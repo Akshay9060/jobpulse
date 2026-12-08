@@ -1,4 +1,6 @@
-﻿# 📊 JobPulse — Job Market Analytics Dashboard
+# Demo is Live
+ 
+ # 📊 JobPulse — Job Market Analytics Dashboard
 
 An end-to-end data pipeline that scrapes real remote job listings, cleans them with Pandas/NumPy, stores them in SQLite, and serves an interactive dashboard via Flask.
 
