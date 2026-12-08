@@ -1,6 +1,6 @@
-# Demo is Live
- 
- # 📊 JobPulse — Job Market Analytics Dashboard
+﻿# 📊 JobPulse — Job Market Analytics Dashboard
+
+**Live Demo:** https://jobpulse-uz4p.onrender.com/
 
 An end-to-end data pipeline that scrapes real remote job listings, cleans them with Pandas/NumPy, stores them in SQLite, and serves an interactive dashboard via Flask.
 
@@ -11,7 +11,9 @@ An end-to-end data pipeline that scrapes real remote job listings, cleans them w
 - **Database:** SQLite (SQL)
 - **Backend:** Flask, Flask-CORS
 - **Frontend:** HTML, CSS, JavaScript, Chart.js
-- **Deployment:** Docker
+- **Deployment:** Docker, Render
+
+> **Note:** The free Render tier sleeps after 15 minutes of inactivity. First load may take ~30s to wake up.
 
 ## 🐳 Run with Docker (recommended)
 
