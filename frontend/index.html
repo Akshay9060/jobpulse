@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JobPulse | Job Market Analytics</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>📊 JobPulse</h1>
+        <p>Live insights from real remote job listings</p>
+    </header>
+
+    <main class="grid">
+        <section class="card">
+            <h2>Top Skills</h2>
+            <canvas id="skillsChart"></canvas>
+        </section>
+        <section class="card">
+            <h2>Remote vs On-site</h2>
+            <canvas id="remoteChart"></canvas>
+        </section>
+        <section class="card">
+            <h2>Top Hiring Companies</h2>
+            <canvas id="companyChart"></canvas>
+        </section>
+        <section class="card">
+            <h2>Top Locations</h2>
+            <canvas id="locationChart"></canvas>
+        </section>
+        <section class="card wide">
+            <h2>Recent Listings</h2>
+            <div id="jobList" class="job-list">Loading…</div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
