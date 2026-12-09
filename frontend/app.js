@@ -1,5 +1,3 @@
-// Works when served by Flask (same origin). If frontend is hosted separately,
-// change API to your Flask/Render URL, e.g. "https://jobpulse.onrender.com/api".
 const API = "/api";
 
 async function fetchJSON(url) {
